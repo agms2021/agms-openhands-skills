@@ -1,0 +1,8 @@
+{
+  "name": "agms-engineering-skills",
+  "version": "1.0.1",
+  "description": "AGMS engineering workflows for project audits, databases, web-Android parity, debugging, security, APIs, regression and release readiness.",
+  "author": { "name": "AGMS" },
+  "license": "MIT",
+  "repository": "https://github.com/agms2021/agms-openhands-skills"
+}
