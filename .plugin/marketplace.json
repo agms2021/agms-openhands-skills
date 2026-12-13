@@ -1,0 +1,16 @@
+{
+  "name": "agms-engineering-skills",
+  "owner": { "name": "AGMS" },
+  "metadata": { "description": "AGMS engineering workflow skills for OpenHands", "version": "1.0.1" },
+  "plugins": [{
+    "name": "agms-engineering-skills",
+    "description": "Ten AGMS engineering skills for project quality and release safety.",
+    "source": "./",
+    "strict": false,
+    "skills": [
+      "./skills/agms-android-profiler","./skills/agms-play-policy-insights","./skills/agms-full-project-audit",
+      "./skills/agms-database-migration","./skills/agms-web-android-parity","./skills/agms-production-debugging",
+      "./skills/agms-security-audit","./skills/agms-api-contract","./skills/agms-automated-regression","./skills/agms-release-readiness"
+    ]
+  }]
+}
