@@ -1,16 +1,60 @@
 {
   "name": "agms-engineering-skills",
-  "owner": { "name": "AGMS" },
-  "metadata": { "description": "AGMS engineering workflow skills for OpenHands", "version": "1.0.1" },
-  "plugins": [{
-    "name": "agms-engineering-skills",
-    "description": "Ten AGMS engineering skills for project quality and release safety.",
-    "source": "./",
-    "strict": false,
-    "skills": [
-      "./skills/agms-android-profiler","./skills/agms-play-policy-insights","./skills/agms-full-project-audit",
-      "./skills/agms-database-migration","./skills/agms-web-android-parity","./skills/agms-production-debugging",
-      "./skills/agms-security-audit","./skills/agms-api-contract","./skills/agms-automated-regression","./skills/agms-release-readiness"
-    ]
-  }]
+  "owner": {
+    "name": "AGMS"
+  },
+  "description": "AGMS engineering skills for project quality and release safety.",
+  "plugins": [],
+  "skills": [
+    {
+      "name": "agms-android-profiler",
+      "source": "./skills/agms-android-profiler",
+      "description": "Diagnose Android startup latency, UI jank, ANRs, CPU and memory pressure, battery use, and Perfetto traces."
+    },
+    {
+      "name": "agms-play-policy-insights",
+      "source": "./skills/agms-play-policy-insights",
+      "description": "Audit Android permissions, privacy disclosures, identity flows and Google Play policy readiness."
+    },
+    {
+      "name": "agms-full-project-audit",
+      "source": "./skills/agms-full-project-audit",
+      "description": "End-to-end audit of requirements, design, architecture, database, APIs, agents, security, tests and release."
+    },
+    {
+      "name": "agms-database-migration",
+      "source": "./skills/agms-database-migration",
+      "description": "Design, review, apply and verify Supabase, PostgreSQL, SQLite and Android Room migrations."
+    },
+    {
+      "name": "agms-web-android-parity",
+      "source": "./skills/agms-web-android-parity",
+      "description": "Keep AGMS web admin and native Android features, roles and workflows aligned."
+    },
+    {
+      "name": "agms-production-debugging",
+      "source": "./skills/agms-production-debugging",
+      "description": "Evidence-led diagnosis and safe remediation of AGMS preview and production incidents."
+    },
+    {
+      "name": "agms-security-audit",
+      "source": "./skills/agms-security-audit",
+      "description": "Audit identity, RBAC/RLS, APIs, secrets, Android data protection and agent tooling."
+    },
+    {
+      "name": "agms-api-contract",
+      "source": "./skills/agms-api-contract",
+      "description": "Design and validate API contracts across Next.js, Supabase, Android and web clients."
+    },
+    {
+      "name": "agms-automated-regression",
+      "source": "./skills/agms-automated-regression",
+      "description": "Plan and run focused regression tests across Android, web, APIs and databases."
+    },
+    {
+      "name": "agms-release-readiness",
+      "source": "./skills/agms-release-readiness",
+      "description": "Verify source, migrations, security, parity, tests, deployment and rollback release gates."
+    }
+  ]
 }
