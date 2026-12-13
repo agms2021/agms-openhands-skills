@@ -154,3 +154,18 @@ These instructions govern AGMS engineering work when this file is present in the
 
 ## Completion Standard
 A task is complete only when its acceptance criteria are met, required tests pass, relevant platform parity is verified or explicitly tracked under the approved phased exception, documentation is updated, and evidence is reported. Otherwise mark it In Progress or Blocked with the exact reason.
+
+## P0 — Mandatory Cross-AI Memory-First Startup (2026-12-14)
+
+Every agent using these AGMS skills MUST, before task planning or execution:
+
+1. Search the connected Engram AI Memory vault **Agms2021** for the project, task, prior decisions, user constraints, incidents and latest handoff.
+2. Read **`AGMS AI Context Continuity Protocol.md`** from that vault.
+3. Read the target repository's `AGENTS.md` and canonical Master File / Memory Bank before edits.
+4. Verify live quotas, billing, access, branch and target environment before CI, builds, paid APIs, deployment or production changes. Do not trust stale quota/reset notes.
+5. If memory or required instructions cannot be accessed, report the exact gap and pause consequential changes; do not guess or make the user repeat retrievable facts.
+6. At completion, write verified outcomes, evidence, blockers and next steps back to the canonical project record and relevant Engram note.
+
+**GitHub Actions cost guard:** User reported Actions included compute exhausted on 2026-12-13. Avoid unnecessary workflows/APK builds. Verify current quota before triggering any Actions run. Do not initiate paid usage without explicit approval.
+
+**Single-source rule:** Engram is the shared cross-AI continuity reference; each project Master File remains authoritative for that project's details. Do not create duplicate memory databases or overwrite project-specific constraints.
